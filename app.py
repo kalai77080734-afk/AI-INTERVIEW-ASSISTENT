@@ -8,7 +8,8 @@ with st.sidebar:
 
     with st.expander("My Profile"):
         st.subheader("Profile Details")
-        st.write("**Name:** Kalaiyarasan A")
+        st.write("**Name:** KALAIYARASAN A")
+        st.write("**Age:** 20")
         st.write("**Year:** 3rd year")
         st.write("**College:** Sethu Institute of Technology")
         st.write("**Self Introduction:**")
